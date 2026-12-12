@@ -11,6 +11,16 @@
       >
     </div>
     <div class="inline-flex items-center space-x-1.5 flex-wrap gap-y-1">
+      <!-- Main Portal Home Link -->
+      <a
+        href="/"
+        class="flex items-center space-x-1.5 py-1 px-2.5 text-xs font-mono font-bold text-gray-700 dark:text-slate-200 bg-gray-100 dark:bg-slate-800/90 border border-gray-300 dark:border-slate-700 rounded-lg hover:bg-gray-200 dark:hover:bg-slate-700 transition-all shadow-sm cursor-pointer no-underline"
+        title="http://yeardayhour.duckdns.org/ 로 이동"
+      >
+        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+        <span>yeardayhour.duckdns.org</span>
+      </a>
+
       <!-- Compact Date Picker Input for Custom Champion Date -->
       <div class="flex items-center space-x-1 bg-gray-100 dark:bg-slate-800 p-0.5 px-1 rounded-md border border-gray-200 dark:border-slate-700 text-xs">
         <span class="text-[11px] text-gray-500 dark:text-slate-400 pl-0.5">📅</span>

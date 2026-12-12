@@ -17,4 +17,7 @@ venv*/
 
 # OS
 .DS_Store
-Thumbs.db
+Thumbs.db
+
+# Runtime data
+data/champdle_records.json
